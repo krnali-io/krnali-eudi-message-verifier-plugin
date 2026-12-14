@@ -15,7 +15,7 @@ operations with test credentials.
   on the phone and install TestFlight and the compatible beta build, if offered.
   This is Trinsic's distribution, configured to trust Trinsic's certificates.
   Its [documented setup](https://docs.trinsic.id/docs/eudi-reference-wallet)
-  issues FormEU credentials, but presentation to our hosted verifier has not yet
+  uses the Trinsic issuer. Presentation to our hosted verifier has not yet
   been confirmed. Do not describe it as a tested compatible wallet yet.
 - **iPhone, official reference build:** the [official instructions](https://github.com/eu-digital-identity-wallet/eudi-app-ios-wallet-ui#how-to-use-the-application)
   require iOS 17 or later and an Xcode build, unless an organization supplies an
@@ -23,17 +23,15 @@ operations with test credentials.
   installable asset; no public invitation distributed directly by the official
   reference project has been verified.
 
-For the Trinsic iPhone build, create a PIN, then select **Add my Digital ID →
-issuer.eudiw.dev → PID Combined**. Continue to the issuer, choose **FormEU →
-Submit**, enter fictional birth date, family name, given name and nationality,
-then select **Authorize**, wait for issuance and tap **Done**.
+For the Trinsic iPhone build, follow [Trinsic’s instructions](https://docs.trinsic.id/docs/eudi-reference-wallet).
+Set the PIN. If the issuance screen does not open, select **Add Document** and the
+**Trinsic issuer**. Choose **Issue to Wallet**.
 
-For the official reference app, create the wallet PIN. In Documents, select
-**+ → From list → PID**. At the
-issuer, select **Country Selection → FormEU** and enter a fictional test person.
-Use an adult date of birth for this test identity. Complete issuance
-and confirm the PID appears in the wallet. The official issuer also supports
-credential offers from [issuer.eudiw.dev](https://issuer.eudiw.dev/).
+Our proposed FormEU route is a separate, unconfirmed experiment. In a compatible
+reference wallet, look for a PID document from [the EU test issuer](https://issuer.eudiw.dev/).
+If FormEU is available, enter fictional details. Trinsic’s distribution may
+neither offer nor trust this issuer. Issuance alone cannot prove presentation
+compatibility. An approved presentation and a wrong-name result remain pending.
 
 First present to the [official EUDI verifier](https://verifier.eudiw.dev/) to
 isolate phone/credential setup from our integration. Record wallet version,
